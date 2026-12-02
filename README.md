@@ -1,2 +1,3 @@
-# Python-Projects
+# Python Class
 Smectechnologies
+Projects that are done
