@@ -1,0 +1,234 @@
+:root {
+  --forest: #123f35;
+  --green: white;
+  --white:#18332d;
+  --gold: #c58b45;
+  --sand: #f7f5ef;
+  --ink: #1d6955;
+  /* #1d6955 */
+  --me:#9fa09fba;
+  --bothlook:#ACE1AF;
+  --black:#000;
+}
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);  
+  font-family: 'DM Sans', sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Baskervville SC', serif;
+  /* serif */
+  /* Besley */
+  /* Baskervville SC */
+  /* Playfair Display' */
+}
+.brand {
+  color: var(--forest) !important;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -.5px;
+}
+
+.brand span { color: var(--gold); }
+/* body {
+    font-family: Arial, sans-serif;
+    background: #f8f9f6;
+    color: #26352d;
+} */
+
+.navbar {
+    background: transparent;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: white;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+  color: var(--forest);
+  font-weight: 600;
+  transition: color .25s ease;
+  background: transparent;
+    margin-left: 20px;
+}
+
+.nav-link:hover,
+.nav-link:focus { color: var(--bothlook); }
+
+.hotel-hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1600")
+        center/cover;
+    color: white;
+}
+
+.hotel-hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.hotel-hero p {
+    font-size: 19px;
+}
+
+.search-box {
+    background: white;
+    color: #26352d;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.search-box label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.btn-search,
+.btn-hotel {
+    background: #245b47;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+}
+
+.btn-search:hover,
+.btn-hotel:hover {
+    background: #c5a15d;
+    color: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.destination-card {
+    display: block;
+    position: relative;
+    text-decoration: none;
+    color: white;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.destination-card h4 {
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    text-shadow: 1px 2px 5px black;
+}
+
+.hotel-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+    height: 100%;
+    transition: .3s;
+}
+
+.hotel-card:hover {
+    transform: translateY(-7px);
+}
+
+.hotel-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.hotel-card h5 {
+    color: #245b47;
+    font-weight: bold;
+}
+
+.hotel-location {
+    color: #b28b43;
+    font-weight: bold;
+}
+
+.details-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.room-box,
+.price-box,
+.booking-form,
+.confirmation-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.07);
+}
+
+.price-box {
+    margin-top: 20px;
+}
+
+.booking-form label {
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.confirmation-box {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 60px 25px;
+}
+
+.confirmation-box h1 {
+    color: #245b47;
+    font-size: 75px;
+}
+
+footer {
+  color: rgba(255,255,255,.7);
+  background: #0b2d26;
+  font-size: .85rem;
+}
+
+@media(max-width:768px) {
+    .hotel-hero h1 {
+        font-size: 35px;
+    }
+
+    .hotel-hero {
+        padding: 60px 0;
+    }
+
+    .details-image {
+        height: 280px;
+    }
+}
